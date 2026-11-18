@@ -5,20 +5,20 @@
 class SnowplowCli < Formula
   desc "Work with Snowplow from the command line"
   homepage "https://github.com/snowplow/snowplow-cli"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.4.0/snowplow-cli_darwin_x86_64"
-      sha256 "f5c1abb3704b16e7a897d0df2143c6f3b23ff49787999a4441c0973f81ad3387"
+      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.5.0/snowplow-cli_darwin_x86_64"
+      sha256 "af17753da4cee6410beb0bd4b5473aec7dc6ab099cf75a76b541107c51042a95"
 
       define_method(:install) do
         bin.install "snowplow-cli_darwin_x86_64" => "snowplow-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.4.0/snowplow-cli_darwin_arm64"
-      sha256 "cbb43d33a6e22636d1346d03be58b5b65035e339b1c08fd446aee2996fc44cfd"
+      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.5.0/snowplow-cli_darwin_arm64"
+      sha256 "aed8b9c21549b2317a3e512bbd8651a8cc3b0bd5567abeab864b26dd6ee518d9"
 
       define_method(:install) do
         bin.install "snowplow-cli_darwin_arm64" => "snowplow-cli"
@@ -28,15 +28,15 @@ class SnowplowCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.4.0/snowplow-cli_linux_x86_64"
-      sha256 "c6b957f26418fe315708f23559f560ee8783d715949d95000ad1a9b3dcb77938"
+      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.5.0/snowplow-cli_linux_x86_64"
+      sha256 "6cbbeffd0aafdfb72c42be2c86c4371879650be5dc98486585e3cb76c0f81354"
       define_method(:install) do
         bin.install "snowplow-cli_linux_x86_64" => "snowplow-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.4.0/snowplow-cli_linux_arm64"
-      sha256 "260fca4139d27c905ff2cf7977d3e930af06ccfa2a73ac0e1af7b83309cb6872"
+      url "https://github.com/snowplow/snowplow-cli/releases/download/v0.5.0/snowplow-cli_linux_arm64"
+      sha256 "0e4e847f9c815a1708f49840ace3eed53a57d284d6873c964baf2c5a6ff78a1c"
       define_method(:install) do
         bin.install "snowplow-cli_linux_arm64" => "snowplow-cli"
       end
